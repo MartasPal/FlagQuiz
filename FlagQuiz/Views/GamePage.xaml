@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="FlagQuiz.Views.GamePage"
+    Title="Game">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <HorizontalStackLayout Spacing="16">
+                <Label Text="{Binding ScoreText}" FontSize="18"/>
+                <Label Text="{Binding LevelText}" FontSize="18"/>
+            </HorizontalStackLayout>
+
+            <Border
+                Stroke="#E0E0E0"
+                StrokeThickness="1"
+                BackgroundColor="#F2F2F2CC"
+                StrokeShape="RoundRectangle 16"
+                Padding="12"
+                Shadow="{Shadow Brush=Black, Opacity=0.15, Radius=8, Offset='0,4'}">
+
+                <Image Source="{Binding FlagUrl}"
+                   HeightRequest="200"
+                   Aspect="AspectFit" />    
+            </Border>
+
+            <Entry Placeholder="Type the country name..."
+                   Text="{Binding UserAnswer}"
+                   ReturnType="Done" />
+
+            <Label Text="{Binding HintText}"
+                   IsVisible="{Binding IsHintVisible}"
+                   FontSize="16"/>
+
+            <HorizontalStackLayout Spacing="12">
+                <Button Text="Hint (-2)" Command="{Binding HintCommand}" />
+                <Button Text="Submit" Command="{Binding SubmitCommand}" />
+            </HorizontalStackLayout>
+
+            <Button Text="Next" Command="{Binding NextCommand}" />
+            <Button Text="Reset Progress (Current Difficulty)" Command="{Binding ResetProgressCommand}" />
+
+            <Label Text="{Binding StatusMessage}" FontSize="14"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

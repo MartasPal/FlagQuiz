@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="FlagQuiz.Views.ScorePage"
+    Title="Score">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+
+        <Label Text="{Binding BestText}" FontSize="16"/>
+
+        <Button Text="Refresh" Command="{Binding LoadCommand}" />
+
+        <CollectionView ItemsSource="{Binding LastResults}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="0,6">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Difficulty}" FontSize="14"/>
+                            <Label Text="{Binding Score, StringFormat='Score: {0}'}" FontSize="16"/>
+                            <Label Text="{Binding CorrectCount, StringFormat='Correct: {0}'}" FontSize="14"/>
+                            <Label Text="{Binding PlayedAtUtc, StringFormat='Played (UTC): {0:u}'}" FontSize="12"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label Text="{Binding StatusMessage}" FontSize="14"/>
+
+    </VerticalStackLayout>
+</ContentPage>

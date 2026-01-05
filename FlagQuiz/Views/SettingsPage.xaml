@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:models="clr-namespace:FlagQuiz.Models"
+    x:Class="FlagQuiz.Views.SettingsPage"
+    Title="Settings">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+
+        <Label Text="Difficulty" FontSize="18"/>
+
+        <Picker Title="Select difficulty"
+                SelectedItem="{Binding SelectedDifficulty}">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type models:Difficulty}">
+                    <models:Difficulty>Easy</models:Difficulty>
+                    <models:Difficulty>Hard</models:Difficulty>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Label Text="Easy = Europe, Hard = World" FontSize="14"/>
+
+        <Label Text="{Binding StatusMessage}" FontSize="14"/>
+
+    </VerticalStackLayout>
+</ContentPage>
