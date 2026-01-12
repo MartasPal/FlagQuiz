@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="456" height="456" viewBox="0 0 456 456" version="1.1" xmlns="http://www.w3.org/2000/svg">
-    <rect x="0" y="0" width="456" height="456" fill="#512BD4" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background (rounded square) -->
+  <rect x="96" y="96" width="832" height="832" rx="200" fill="#0F172A"></rect>
+
+  <!-- Subtle highlight -->
+  <path d="M210 350c80-170 260-260 430-240 90 10 170 50 240 120 0 0-90-40-200-35-220 10-390 130-470 260z" fill="#1E293B" opacity="0.6"></path>
+
+  <!-- Flag pole -->
+  <rect x="320" y="250" width="54" height="540" rx="24" fill="#E5E7EB"></rect>
+  <circle cx="347" cy="230" r="34" fill="#E5E7EB"></circle>
+
+  <!-- Flag (waving shape) -->
+  <path d="M374 288
+           C 520 240, 590 300, 710 260
+           C 740 250, 760 250, 790 260
+           L 790 520
+           C 760 510, 740 510, 710 520
+           C 590 560, 520 500, 374 548
+           Z" fill="#38BDF8"></path>
+
+  <!-- Flag stripes -->
+  <path d="M374 340
+           C 520 295, 595 340, 710 305
+           C 740 295, 760 295, 790 305
+           L 790 365
+           C 760 355, 740 355, 710 365
+           C 595 400, 520 355, 374 400
+           Z" fill="#F8FAFC" opacity="0.95"></path>
+
+  <path d="M374 420
+           C 520 375, 595 420, 710 385
+           C 740 375, 760 375, 790 385
+           L 790 445
+           C 760 435, 740 435, 710 445
+           C 595 480, 520 435, 374 480
+           Z" fill="#22C55E" opacity="0.95"></path>
+
+  <!-- Checkmark badge -->
+  <circle cx="710" cy="700" r="120" fill="#22C55E"></circle>
+  <path d="M650 700 L690 740 L780 650" fill="none" stroke="#0B1220" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
